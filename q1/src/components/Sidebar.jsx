@@ -33,7 +33,7 @@ export default function Sidebar({ addFleet}) {
             />
             <select
             value={from.category}
-            onChange={(e)=>setForm({...from,category.value})}
+            onChange={(e)=>setForm({...from.category.value})}
             >
                 <option value="">select category</option>
                 <option>Auto</option>
@@ -55,5 +55,5 @@ export default function Sidebar({ addFleet}) {
             <button onClick={handleSubmit}>Add Fleet</button>
         </div>
     );
-    
+
 }
